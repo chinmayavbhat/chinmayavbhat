@@ -1,0 +1,25 @@
+# --- Vivado & EDA Temporary Files ---
+*.jou
+*.log
+*.pb
+*.dcp
+*.vds
+*.vdi
+*.os
+*.str
+*.debug
+*.dir
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.sdk/
+
+# --- SEMulator3D / Virtual Fab Files ---
+*.mesh
+*.vmed
+temp/
+build/
+results/
